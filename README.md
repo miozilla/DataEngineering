@@ -14,6 +14,7 @@ DataEngineering
 | - | ![bigtable 🌀](https://github.com/miozilla/bigtable) | Bigtable Database | GCP, NOSQL, Backup, cbt CLI |
 | - | ![cdfgs 📚🐸💥](https://github.com/miozilla/cdfgs) | NYT Best Sellers | Cloud Data Fusion, Pipeline Studio, Managed Service for Apache Spark, Dataproc, Transformations, BigQuery |
 | - | ![cosmosdbcassandra 🪐](https://github.com/miozilla/cosmosdbcassandra) | Automotive | Cosmosdb, Cassandra, cql |
+| - | ![databricksmlp02-eda 🧱✨](https://github.com/miozilla/databricksmlp02-eda)| Exploratory Data Analysis (EDA) & Feature Engineering | Databricks, Spark, Pandas, PySpark Dataframe, Visualization, Statistics |
 | - | ![datafactory 🏭](https://github.com/miozilla/datafactory) | Data Factory | Blob, datafactory, bicep |
 | - | ![dataflowbeam 🗼](https://github.com/miozilla/dataflowbeam) | Dataflow & Apache Beam | IAM |
 | - | ![dataprochs 🐘🐝](https://github.com/miozilla/dataprochs) | Dataproc Cluster | Apache Hadoop, MapReduce, Spark, YARN, HDFS | 
